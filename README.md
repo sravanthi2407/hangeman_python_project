@@ -1,3 +1,1 @@
-Project: Hangman Game
-Language: Python
-Concepts Used: Loops, Conditionals, Functions, Lists, Strings
+Python Hangman Game – A command-line word guessing game where players attempt to reveal a hidden word by guessing letters within limited tries. Built to practice Python programming concepts such as loops, conditionals, functions, and string manipulation.
